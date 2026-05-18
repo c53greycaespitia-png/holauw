@@ -1,0 +1,624 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Montserrat', sans-serif;
+    overflow-x:hidden;
+    background:#f5f5f5;
+}
+
+/* HERO PRINCIPAL */
+.hero{
+    height:100vh;
+
+    background:
+    linear-gradient(rgba(5,15,30,0.75),
+    rgba(5,15,30,0.80)),
+    url('img/independencia.jpg')
+    center/cover no-repeat;
+
+    color:white;
+
+    position:relative;
+}
+
+/* EFECTO VISUAL */
+.hero::before{
+    content:"";
+
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    background:url('https://www.transparenttextures.com/patterns/stardust.png');
+
+    opacity:0.25;
+}
+
+/* NAVBAR */
+nav{
+    width:90%;
+    margin:auto;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:25px 0;
+
+    position:relative;
+    z-index:2;
+}
+
+/* LOGO */
+.logo{
+    font-size:32px;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+/* MENU */
+nav ul{
+    display:flex;
+    list-style:none;
+
+    background:rgba(255,255,255,0.12);
+
+    padding:15px 30px;
+
+    border-radius:40px;
+
+    backdrop-filter:blur(10px);
+}
+
+nav ul li{
+    margin:0 15px;
+}
+
+/* LINKS */
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+
+    position:relative;
+
+    transition:0.3s;
+}
+
+/* HOVER MENU */
+nav ul li a::after{
+    content:"";
+
+    position:absolute;
+
+    width:0%;
+    height:2px;
+
+    background:#d4af37;
+
+    left:0;
+    bottom:-5px;
+
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+/* CONTENIDO HERO */
+.hero-content{
+    text-align:center;
+
+    margin-top:90px;
+
+    padding:20px;
+
+    position:relative;
+    z-index:2;
+
+    animation:fadeUp 1.2s ease;
+}
+
+/* TITULO */
+.hero-content h1{
+    font-family:'Playfair Display', serif;
+
+    font-size:95px;
+
+    letter-spacing:5px;
+
+    margin-bottom:20px;
+
+    text-shadow:
+0 0 10px rgba(255,255,255,0.3),
+0 0 25px rgba(0,170,255,0.6);
+
+    animation:fadeUp 1.2s ease;
+}
+
+/* SLOGAN */
+.slogan{
+    font-family:'Allura', cursive;
+
+    font-size:40px;
+
+    background:rgba(255,255,255,0.18);
+
+    display:inline-block;
+
+    padding:10px 35px;
+
+    border-radius:30px;
+
+    margin-bottom:35px;
+
+    transition:0.3s;
+}
+
+.slogan:hover{
+    transform:scale(1.05);
+}
+
+/* DESCRIPCIÓN */
+.descripcion{
+    max-width:850px;
+
+    margin:auto;
+
+    font-size:22px;
+
+    line-height:1.6;
+}
+
+/* VIDEO */
+.video-container{
+    margin-top:40px;
+}
+
+.video-container iframe{
+    width:65%;
+    height:350px;
+
+    border:none;
+
+    border-radius:20px;
+
+    transition:0.4s;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.5);
+}
+
+.video-container iframe:hover{
+    transform:scale(1.03);
+}
+
+/* SUBPÁGINAS */
+.subpage-header{
+    background:#0f1d33;
+    padding-bottom:20px;
+}
+
+/* CONTENIDO GENERAL */
+.contenido-pagina{
+    width:90%;
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:80px 0;
+}
+
+/* TITULOS */
+.contenido-pagina h1{
+    text-align:center;
+
+    font-size:60px;
+
+    margin-bottom:50px;
+
+    color:#0f1d33;
+
+    font-family:'Playfair Display', serif;
+}
+
+/* CARDS */
+.card{
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+
+    animation:fadeUp 1s ease;
+}
+
+.card h2{
+    margin-bottom:20px;
+
+    color:#0f1d33;
+}
+
+/* TIMELINE */
+.timeline{
+    margin-left:20px;
+}
+
+.timeline li{
+    margin-bottom:15px;
+}
+
+/* GRID EQUIPO */
+.team-grid{
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+}
+
+/* TARJETAS EQUIPO */
+.team-card{
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+
+    transition:0.4s;
+}
+
+.team-card:hover{
+    transform:translateY(-10px);
+}
+
+/* IMÁGENES EQUIPO */
+.team-card img{
+    width:140px;
+    height:140px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    margin-bottom:20px;
+
+    border:4px solid #d4af37;
+
+    transition:0.4s;
+}
+
+.team-card img:hover{
+    transform:scale(1.08);
+}
+
+.team-card h2{
+    color:#0f1d33;
+
+    margin-bottom:15px;
+}
+
+/* VIDEO CARD */
+.video-card{
+    background:white;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    margin-top:40px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+
+    animation:fadeUp 1s ease;
+}
+
+.video-card h2{
+    margin-bottom:20px;
+
+    color:#0f1d33;
+}
+
+.video-card p{
+    margin-bottom:30px;
+
+    font-size:18px;
+}
+
+/* VIDEO PRO */
+.video-card video{
+    width:75%;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.4);
+
+    transition:0.4s;
+}
+
+.video-card video:hover{
+    transform:scale(1.02);
+}
+
+/* ANIMACIÓN */
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+
+    .hero-content h1{
+        font-size:55px;
+    }
+
+    .slogan{
+        font-size:28px;
+    }
+
+    .descripcion{
+        font-size:18px;
+    }
+
+    .video-container iframe{
+        width:90%;
+        height:250px;
+    }
+
+    .video-card video{
+        width:100%;
+    }
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        margin-top:20px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .contenido-pagina h1{
+        font-size:40px;
+    }
+}
+    
+/* ===== CONTEXTO HISTÓRICO ===== */
+
+.historia{
+    background:linear-gradient(135deg,#07152b,#102b5c);
+    padding:100px 10%;
+    font-family:'Poppins', sans-serif;
+    color:white;
+    position:relative;
+    overflow:hidden;
+}
+
+/* TITULO PRINCIPAL */
+
+.historia h1{
+    text-align:center;
+    font-size:60px;
+    color:rgb(244, 241, 229);
+    margin-bottom:10px;
+
+    font-family:'Playfair Display', serif;
+
+    text-shadow:
+    0 0 10px rgba(69, 122, 200, 0.4),
+    0 0 25px rgba(138, 212, 241, 0.913);
+}
+
+/* SUBTITULO */
+
+.historia h2{
+    text-align:center;
+    color:white;
+    font-size:28px;
+    margin-bottom:25px;
+}
+
+/* INTRO */
+
+.intro{
+    text-align:center;
+    max-width:850px;
+    margin:auto;
+
+    color:#f1f1f1;
+
+    line-height:1.8;
+
+    margin-bottom:80px;
+
+    font-size:18px;
+}
+
+/* ===== TIMELINE ===== */
+
+.timeline{
+    position:relative;
+    max-width:1000px;
+    margin:auto;
+}
+
+/* LINEA CENTRAL */
+
+.timeline::before{
+    content:"";
+
+    position:absolute;
+
+    width:4px;
+
+    background:gold;
+
+    top:0;
+    bottom:0;
+
+    left:50%;
+
+    transform:translateX(-50%);
+}
+
+/* EVENTOS */
+
+.evento{
+    position:relative;
+    width:50%;
+    padding:30px 40px;
+}
+
+/* IZQUIERDA */
+
+.left{
+    left:0;
+}
+
+/* DERECHA */
+
+.right{
+    left:50%;
+}
+
+/* CIRCULOS */
+
+.evento::after{
+    content:"";
+
+    position:absolute;
+
+    width:22px;
+    height:22px;
+
+    background:#07152b;
+
+    border:4px solid gold;
+
+    border-radius:50%;
+
+    top:40px;
+
+    z-index:10;
+}
+
+.left::after{
+    right:-13px;
+}
+
+.right::after{
+    left:-13px;
+}
+
+/* TARJETAS */
+
+.contenido{
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,0.15);
+
+    padding:30px;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.25);
+
+    transition:0.4s;
+}
+
+/* HOVER */
+
+.contenido:hover{
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 0 25px rgba(255,215,0,0.25);
+}
+
+/* FECHAS */
+
+.fecha{
+    display:inline-block;
+
+    background:gold;
+
+    color:#07152b;
+
+    padding:8px 18px;
+
+    border-radius:50px;
+
+    font-weight:bold;
+
+    margin-bottom:15px;
+}
+
+/* TITULOS TARJETAS */
+
+.contenido h3{
+    color:gold;
+
+    margin-bottom:12px;
+
+    font-size:24px;
+}
+
+/* PARRAFOS */
+
+.contenido p{
+    color:#f5f5f5;
+
+    line-height:1.7;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .timeline::before{
+        left:20px;
+    }
+
+    .evento{
+        width:100%;
+
+        padding-left:70px;
+        padding-right:20px;
+
+        left:0 !important;
+    }
+
+    .evento::after{
+        left:8px !important;
+    }
+}
